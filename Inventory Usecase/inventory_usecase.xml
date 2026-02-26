@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Inventory Test suite">
+
+<test name = "Asset Request Test">
+
+<classes>
+    <class name = "testRunners.TestCaseAR">
+    </class>
+</classes>
+
+</test>
+
+
+
+
+
+
+
+
+
+
+
+
+</suite>
